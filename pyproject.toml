@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctxready"
+version = "0.1.0"
+description = "Score whether enterprise data is ready to be agent context: siloed, stale, conflicting checks (offline, stdlib only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["ctxready"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
